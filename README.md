@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contexts: Device Detection for TYPO3
 
 [![TYPO3 12](https://img.shields.io/badge/TYPO3-12-green.svg)](https://get.typo3.org/version/12)
@@ -9,7 +9,7 @@
 
 Device detection context types for TYPO3. Show pages and content elements based on the visitor's device type (mobile, tablet, desktop), browser, or operating system.
 
-**Part of the [Contexts extension suite](https://github.com/netresearch/t3x-contexts) by [Netresearch](https://www.netresearch.de/).**
+**Part of the [Contexts extension suite](https://github.com/lufox-digital/t3x-contexts) by [Lufox](https://www.lufox.de/).**
 
 ## Features
 
@@ -23,7 +23,7 @@ Device detection context types for TYPO3. Show pages and content elements based 
 
 - TYPO3 12.4 LTS or 13.4 LTS
 - PHP 8.2 or higher
-- [Contexts](https://github.com/netresearch/t3x-contexts) extension v4.0+
+- [Contexts](https://github.com/lufox-digital/t3x-contexts) extension v4.0+
 
 ## Installation
 
@@ -105,8 +105,8 @@ Full documentation is available at [docs.typo3.org](https://docs.typo3.org/) (co
 
 ## Related Extensions
 
-- **[contexts](https://github.com/netresearch/t3x-contexts)** - Base contexts extension (required)
-- **[contexts_geolocation](https://github.com/netresearch/t3x-contexts_geolocation)** - Geolocation-based contexts
+- **[contexts](https://github.com/lufox-digital/t3x-contexts)** - Base contexts extension (required)
+- **[contexts_geolocation](https://github.com/lufox-digital/t3x-contexts_geolocation)** - Geolocation-based contexts
 
 ## Development
 
@@ -133,7 +133,7 @@ This extension is licensed under the [GNU Affero General Public License v3.0](LI
 
 ## Credits
 
-Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/).
+Developed and maintained by [Lufox Digital GmbH](https://www.lufox.de/).
 
 Device detection powered by [Matomo DeviceDetector](https://github.com/matomo-org/device-detector).
 

@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -9,9 +9,9 @@ $EM_CONF[$_EXTKEY] = [
     'title' => 'Contexts: Device Detection',
     'description' => 'Device detection context types (device type, OS, browser) for the contexts extension, using Matomo DeviceDetector for user-agent parsing.',
     'category' => 'misc',
-    'author' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
     'author_email' => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'license' => 'AGPL-3.0-or-later',
     'state' => 'stable',
     'version' => '2.0.0',

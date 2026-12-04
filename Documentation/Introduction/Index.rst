@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-   SPDX-FileCopyrightText: Netresearch DTT GmbH
+   SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -87,7 +87,7 @@ Requirements
 
 - TYPO3 v12.4 LTS or v13.4 LTS.
 - PHP 8.2 or higher.
-- The `contexts <https://github.com/netresearch/t3x-contexts>`__ extension (v4.0+).
+- The `contexts <https://github.com/lufox-digital/t3x-contexts>`__ extension (v4.0+).
 
 Technical details
 =================

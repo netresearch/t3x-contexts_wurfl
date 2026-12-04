@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contributing to TYPO3 Contexts Device Detection Extension
 
 Thank you for your interest in contributing to the TYPO3 Contexts Device Detection (WURFL) extension!
@@ -48,17 +48,17 @@ Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ## Reporting Issues
 
-Please use [GitHub Issues](https://github.com/netresearch/t3x-contexts_wurfl/issues) to report bugs or request features.
+Please use [GitHub Issues](https://github.com/lufox-digital/t3x-contexts_wurfl/issues) to report bugs or request features.
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles and their responsibilities, how decisions are made and how disagreements are resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, license and static-analysis findings must be fixed, by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): where CI and release credentials are stored, who may use them, and when they are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the accounts with admin or write access to this repository.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles and their responsibilities, how decisions are made and how disagreements are resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, license and static-analysis findings must be fixed, by when, and how exceptions are recorded.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): where CI and release credentials are stored, who may use them, and when they are rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the accounts with admin or write access to this repository.
 
 Checks that run on every pull request in this repository:
 

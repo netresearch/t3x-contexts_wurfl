@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — Classes/
@@ -77,7 +77,7 @@ final readonly class DeviceInfo
 - Base context API: `.Build/vendor/netresearch/contexts/Classes/Context/AbstractContext.php` (after `composer install`)
 - DeviceDetector API: https://github.com/matomo-org/device-detector
 - Architecture decisions: `../docs/adr/`, component map: `../docs/ARCHITECTURE.md`
-- Open a GitHub issue: https://github.com/netresearch/t3x-contexts_wurfl/issues
+- Open a GitHub issue: https://github.com/lufox-digital/t3x-contexts_wurfl/issues
 
 ## House Rules
 

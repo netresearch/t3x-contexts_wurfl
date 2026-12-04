@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -40,9 +40,9 @@ use function in_array;
  * - Chrome, Firefox, Safari, Microsoft Edge, Opera, Internet Explorer
  * - Mobile Safari, Chrome Mobile, Firefox Mobile, Samsung Browser
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  *
- * @see https://www.netresearch.de
+ * @see https://www.lufox.de/
  */
 class BrowserContext extends AbstractContext
 {

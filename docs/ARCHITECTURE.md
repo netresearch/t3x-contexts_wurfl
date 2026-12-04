@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Architecture
 
 Agent-facing component map for `netresearch/contexts-wurfl`. Facts here are verified against the source files listed; when code and this document disagree, the code wins — fix this file in the same PR.
 
 ## System Overview
 
-The extension adds two context types to the [netresearch/contexts](https://github.com/netresearch/t3x-contexts) base extension: `device` and `browser`. Editors configure them in the TYPO3 backend via FlexForms; at frontend request time the base extension evaluates every configured context, and these types answer their `match()` by parsing the visitor's User-Agent with `matomo/device-detector`.
+The extension adds two context types to the [netresearch/contexts](https://github.com/lufox-digital/t3x-contexts) base extension: `device` and `browser`. Editors configure them in the TYPO3 backend via FlexForms; at frontend request time the base extension evaluates every configured context, and these types answer their `match()` by parsing the visitor's User-Agent with `matomo/device-detector`.
 
 ## Components
 

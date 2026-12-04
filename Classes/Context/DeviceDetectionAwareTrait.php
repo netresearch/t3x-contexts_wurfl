@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -29,9 +29,9 @@ use TYPO3\CMS\Core\Utility\GeneralUtility;
  * operation; the lazy fallback covers the code paths where TYPO3 instantiates
  * a context from a database row without going through the container.
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  *
- * @see https://www.netresearch.de
+ * @see https://www.lufox.de/
  */
 trait DeviceDetectionAwareTrait
 {

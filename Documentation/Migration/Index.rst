@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-   SPDX-FileCopyrightText: Netresearch DTT GmbH
+   SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -239,7 +239,7 @@ Getting help
 
 If you encounter issues during migration:
 
-1. Check the `GitHub issues <https://github.com/netresearch/t3x-contexts_wurfl/issues>`__
+1. Check the `GitHub issues <https://github.com/lufox-digital/t3x-contexts_wurfl/issues>`__
    for known problems and solutions.
 2. Open a new issue with details about your migration scenario.
-3. Contact `Netresearch <https://www.netresearch.de/>`__ for commercial support.
+3. Contact `Lufox <https://www.lufox.de/>`__ for commercial support.

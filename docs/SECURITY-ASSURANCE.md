@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
 What users of `contexts_wurfl` can and cannot expect in terms of security, and the argument for it: the data the extension processes, where its detection data comes from, the threat model, trust boundaries, the design principles applied and how common weaknesses are countered. Every claim names the file that implements it. Components and data flow: [ARCHITECTURE.md](ARCHITECTURE.md). Vulnerability reporting: [SECURITY.md](../SECURITY.md).
@@ -8,7 +8,7 @@ The document describes the code on `main`. Statements about dependencies refer t
 
 ## What the extension does, security-wise
 
-It adds two context types to [netresearch/contexts](https://github.com/netresearch/t3x-contexts): `device` and `browser` (`Configuration/TCA/Overrides/tx_contexts_contexts.php`). When the base extension evaluates a context of these types during a frontend request, the extension reads the visitor's `User-Agent` header, classifies it with the `matomo/device-detector` library and answers whether the configured device types or browser names match. The base extension then shows or hides pages and content elements accordingly.
+It adds two context types to [netresearch/contexts](https://github.com/lufox-digital/t3x-contexts): `device` and `browser` (`Configuration/TCA/Overrides/tx_contexts_contexts.php`). When the base extension evaluates a context of these types during a frontend request, the extension reads the visitor's `User-Agent` header, classifies it with the `matomo/device-detector` library and answers whether the configured device types or browser names match. The base extension then shows or hides pages and content elements accordingly.
 
 Despite its extension key, the extension no longer uses WURFL. Version 2.0.0 replaced it with Matomo DeviceDetector ([ADR-0001](adr/0001-replace-wurfl-with-device-detector.md)); no WURFL code, data or table definition remains (the extension has no `ext_tables.sql`).
 
