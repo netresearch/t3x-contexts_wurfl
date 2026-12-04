@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -37,9 +37,9 @@ use Netresearch\ContextsDevice\Service\DeviceDetectionService;
  *
  * The context matches if ANY of the selected device types matches the current device.
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  *
- * @see https://www.netresearch.de
+ * @see https://www.lufox.de/
  */
 class DeviceContext extends AbstractContext
 {

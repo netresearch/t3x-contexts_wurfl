@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -16,7 +16,7 @@ fixes. There is no 1.x line.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within this extension, please report via [GitHub Security Advisories](https://github.com/netresearch/t3x-contexts_wurfl/security/advisories/new).
+If you discover a security vulnerability within this extension, please report via [GitHub Security Advisories](https://github.com/lufox-digital/t3x-contexts_wurfl/security/advisories/new).
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 

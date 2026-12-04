@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # phpat's extension.neon is registered by phpstan/extension-installer, or
 # included by phpstan-shared.php where the installer is not installed.
 services:
