@@ -23,7 +23,7 @@ Documentation/
 
 ## Setup
 
-Rendering needs only Docker — no local toolchain. `CLAUDE.md` in this directory is a regular file (not a symlink): the docs renderer's file layer rejects symlinks inside `Documentation/`.
+Rendering needs only Docker — no local toolchain. No symlinks inside `Documentation/`: the docs renderer's file layer rejects them.
 
 ## Build & Tests
 
